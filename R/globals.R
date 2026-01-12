@@ -37,6 +37,9 @@ kcitemessage <- paste0("When publishing work using the Manifesto Corpus, please 
 
 assign(kmanifestorversion, packageVersion("manifestoR"), envir = mp_cache())
 
+# Declare global variables used in NSE contexts
+utils::globalVariables(c("id", "id_2"))
+
 .onAttach = function(libname, pkgname) {
   packageStartupMessage(paste(kcitemessage,
                 "You can print citation and version information with the function mp_cite().",
